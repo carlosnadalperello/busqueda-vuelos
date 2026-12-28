@@ -374,3 +374,9 @@ consulta;busqueda;ida;vuelta;noches;precio_persona;aerolinea;aeropuertos;directo
 2026-12-27 14:10;Rumanía Semana Santa 2027;2027-07-19;2027-07-25;6;258.5;SWISS;PMI→OTP;no;
 2026-12-27 14:10;Rumanía Semana Santa 2027;2027-07-20;2027-07-25;5;250.0;Wizz Air;PMI→OTP;no;
 2026-12-27 14:10;Rumanía Semana Santa 2027;2027-07-20;2027-07-26;6;276.5;Discover Airlines / Lufthansa City Airlines;PMI→TSR;no;
+2026-12-28 17:31;Rumanía Semana Santa 2027-2;2027-07-21;2027-07-26;5;274.5;SWISS;PMI→OTP;no;
+2026-12-28 17:31;Rumanía Semana Santa 2027-2;2027-07-21;2027-07-27;6;238.5;SWISS;PMI→OTP;no;
+2026-12-28 17:31;Rumanía Semana Santa 2027-2;2027-07-22;2027-07-27;5;256.0;SWISS;PMI→OTP;no;
+2026-12-28 17:31;Rumanía Semana Santa 2027-2;2027-07-22;2027-07-28;6;256.0;SWISS;PMI→OTP;no;
+2026-12-28 17:31;Rumanía Semana Santa 2027-2;2027-07-23;2027-07-28;5;256.0;SWISS;PMI→OTP;no;
+2026-12-28 17:31;Rumanía Semana Santa 2027-2;2027-07-23;2027-07-29;6;149.0;Air Serbia;PMI→CLJ, CLJ→PMI;no;SÍ

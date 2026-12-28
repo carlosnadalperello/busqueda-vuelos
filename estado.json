@@ -1,5 +1,9 @@
 {
  "avisados": {
+  "Rumanía Semana Santa 2027-2|2027-07-23|2027-07-29|PMI→CLJ, CLJ→PMI|Air Serbia": {
+   "fecha": "2026-12-28 17:31",
+   "precio": 149.0
+  },
   "Vietnam|2027-09-05|2027-09-20|PMI→HAN, HAN→PMI|Austrian / Qatar Airways / Iberia": {
    "fecha": "2026-11-08 13:12",
    "precio": 1518.5
@@ -17,10 +21,10 @@
    "precio": 846.0
   }
  },
- "cursor": 63,
+ "cursor": 69,
  "error_avisado": null,
  "uso": {
   "2026-11": 190,
-  "2026-12": 189
+  "2026-12": 196
  }
 }
