@@ -380,3 +380,10 @@ consulta;busqueda;ida;vuelta;noches;precio_persona;aerolinea;aeropuertos;directo
 2026-12-28 17:31;Rumanía Semana Santa 2027-2;2027-07-22;2027-07-28;6;256.0;SWISS;PMI→OTP;no;
 2026-12-28 17:31;Rumanía Semana Santa 2027-2;2027-07-23;2027-07-28;5;256.0;SWISS;PMI→OTP;no;
 2026-12-28 17:31;Rumanía Semana Santa 2027-2;2027-07-23;2027-07-29;6;149.0;Air Serbia;PMI→CLJ, CLJ→PMI;no;SÍ
+2026-12-29 15:57;Rumanía Semana Santa 2027-2;2027-07-24;2027-07-29;5;238.5;SWISS;PMI→OTP;no;
+2026-12-29 15:57;Rumanía Semana Santa 2027-2;2027-07-24;2027-07-30;6;238.5;SWISS;PMI→OTP;no;
+2026-12-29 15:57;Rumanía Semana Santa 2027-2;2027-07-25;2027-07-30;5;254.5;Ryanair;PMI→OTP;no;
+2026-12-29 15:57;Rumanía Semana Santa 2027-2;2027-07-25;2027-07-31;6;274.5;SWISS;PMI→OTP;no;
+2026-12-29 15:57;Rumanía Semana Santa 2027-2;2027-07-26;2027-07-31;5;274.5;SWISS;PMI→OTP;no;
+2026-12-29 15:57;Rumanía Semana Santa 2027-2;2027-07-26;2027-08-01;6;258.5;SWISS;PMI→OTP;no;
+2026-12-29 15:57;Rumanía Semana Santa 2027-2;2027-07-27;2027-08-01;5;258.5;SWISS;PMI→OTP;no;
